@@ -1,6 +1,6 @@
 # Chitsanfei0v0 ![](https://visitor-badge.laobi.icu/badge?page_id=chitsanfei.visitor-badge)
 
-![banner-pid-124586987](https://github.com/user-attachments/assets/19ee00e3-3e07-4cbd-8dc7-1a53a745eff0)
+![banner](https://github.com/user-attachments/assets/6ff5279e-84ac-4e94-8cba-0b34065d780e)
 
 - I am a student of clinical medicine, insisting on living and learning! Recently I have been very busy, so I may not be online as so often!
 
@@ -64,9 +64,9 @@
 
 **🌟 | Starred**
 
-<ul><li><a href=https://github.com/can1357/oh-my-pi>can1357/oh-my-pi</a><p>⌥ Coding agent with the IDE wired in. Built by Stencil Labs.</p></li><li><a href=https://github.com/Lakr233/AssppWeb>Lakr233/AssppWeb</a></li><li><a href=https://github.com/larashero3-dotcom/lieflat-less-ai-tone>larashero3-dotcom/lieflat-less-ai-tone</a><p>一个基于 520 万字语料统计的去 AI 味 skill · An AI-tone removal skill grounded in a 5.2-million-character corpus study</p></li><li><a href=https://github.com/anywhere-labs/dsh-desktop>anywhere-labs/dsh-desktop</a><p>为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。</p></li><li><a href=https://github.com/JosssphZhou/poki>JosssphZhou/poki</a><p>Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.</p></li></ul>
+<ul><li><a href=https://github.com/openclaw/openclaw>openclaw/openclaw</a><p>The AI that really does things. Any OS. Any Platform. The lobster way. 🦞</p></li><li><a href=https://github.com/ccch1mneyyy/dsh-TUI>ccch1mneyyy/dsh-TUI</a><p>DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</p></li><li><a href=https://github.com/JosssphZhou/poki>JosssphZhou/poki</a><p>Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.</p></li><li><a href=https://github.com/RivenLau/orion-key>RivenLau/orion-key</a><p>🔑 Orion Key — 现代化开源自动发卡平台，极简优雅的设计，基于 React + Tailwind CSS + Next.js + Spring Boot + PostgreSQL 全新架构打造，重新定义虚拟数字商品销售体验 #发卡系统 #自动发卡网 #自助发卡</p></li><li><a href=https://github.com/YuKongA/Mishka>YuKongA/Mishka</a><p>[Android] A mihomo GUI</p></li></ul>
 
 ------------
 
 <p align=center><strong><i> To infinity and beyond! </i></strong></p>
-<p align=center>此文件 <i>README</i> <b>间隔 24 小时</b>自动刷新生成！ <b>设计参考为 <a href=https://github.com/Innei/Innei>Innei</a> 的 Github Profile, Thanks.</b><br>刷新于：12/25/26, 10:49 PM<br>下一次刷新：12/26/26, 10:49 PM</p>
+<p align=center>此文件 <i>README</i> <b>间隔 24 小时</b>自动刷新生成！ <b>设计参考为 <a href=https://github.com/Innei/Innei>Innei</a> 的 Github Profile, Thanks.</b><br>刷新于：12/25/26, 10:55 PM<br>下一次刷新：12/26/26, 10:55 PM</p>
