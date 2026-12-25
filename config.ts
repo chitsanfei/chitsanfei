@@ -2,14 +2,17 @@ export const opensource = {
     active: [
         'chitsanfei/rin-asf-bot',
         'chitsanfei/monster-medical-learning-book',
+        'chitsanfei/review-screening-analyzer',
       //'',
     ],
     toys: {
-      limit: 3,
+      limit: 4,
       random: true,
       repos: [
         'chitsanfei/koishi-plugin-setu',
         'chitsanfei/sekai-voice-fetch', 
+        'chitsanfei/chisa',
+        'chitsanfei/shirayuki',
         //'',
       ],
     },
