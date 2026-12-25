@@ -1,6 +1,6 @@
 # Chitsanfei0v0 ![](https://visitor-badge.laobi.icu/badge?page_id=chitsanfei.visitor-badge)
 
-![banner-pid-124586987](https://github.com/user-attachments/assets/19ee00e3-3e07-4cbd-8dc7-1a53a745eff0)
+![banner-pid-124586987](https://github.com/user-attachments/assets/6ff5279e-84ac-4e94-8cba-0b34065d780e)
 
 - I am a student of clinical medicine, insisting on living and learning! Recently I have been very busy, so I may not be online as so often!
 
